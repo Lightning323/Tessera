@@ -20,8 +20,8 @@ Play in freeplay mode (no limits) or survival mode (limited resources, hunger, h
 |  ![screenshot (8).png](meta/screenshots/showcase/screenshot%20%288%29.png)     |   ![screenshot (10).png](meta/screenshots/showcase/screenshot%20%2810%29.png)     |
 |----------|----------|
 |   ![screenshot (9).png](meta/screenshots/showcase/screenshot%20%289%29.png)      |    ![screenshot (7).png](meta/screenshots/showcase/screenshot%20%287%29.png)     | 
-|    ![screenshot (6).png](meta/screenshots/showcase/screenshot%20%286%29.png)     |     ![screenshot (4).png](meta/screenshots/showcase/screenshot%20%284%29.png)   | 
-|![screenshot (2).png](meta/screenshots/showcase/screenshot%20%282%29.png)|![screenshot (18).png](meta/screenshots/showcase/screenshot%20%2818%29.png)|
+
+
 
 
 
@@ -58,7 +58,6 @@ Host a world for others to play or join one hosted by someone else. Anyone on yo
   * Boats
 * Hundreds of Unique blocks
   * Current block variations include Stairs, Slabs, Blocks, Fences, Ladders, Panes,  Banners, Pillars, Carpet, Rails
-    * ![a.jpg](meta/screenshots/a.jpg)
 * Animal entities
   * current animals: Dogs, Cats, Foxes, Horses, Mule, Fish, Beavers
   * animal spawn eggs
